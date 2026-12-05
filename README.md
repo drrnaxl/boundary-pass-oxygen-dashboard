@@ -10,9 +10,7 @@ A near-bottom oxygen inversion occurs when the deepest water contains more disso
 
 ## Report preview
 
-<!-- Upload a screenshot to the repository, then replace this comment with:
 ![Boundary Pass Oxygen Inversions report](episode-explorer.png)
--->
 
 ## What you can explore
 
