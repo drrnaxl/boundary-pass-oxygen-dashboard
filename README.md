@@ -2,6 +2,9 @@
 
 An interactive Power BI report exploring 332 modeled near-bottom dissolved oxygen inversion episodes in Boundary Pass, Salish Sea, from February through April 2016.
 
+## Research Context
+This Power BI report grew out of my UBC co-op research on why near-bottom dissolved oxygen inversions were unusually frequent at Boundary Pass in early 2016. The study compared hourly SalishSeaCast model output for February through April across 2013–2022. The dashboard focuses on 332 modeled episodes from 2016 and lets readers explore their length, peak strength, and tidal conditions.
+
 ## Project question
 
 How long did inversion episodes persist, how strong did they get, and what tidal conditions were present when they peaked?
@@ -11,6 +14,8 @@ A near-bottom oxygen inversion occurs when the deepest water contains more disso
 ## Report preview
 
 ![Boundary Pass Oxygen Inversions report](episode-explorer.png)
+
+- **Report:** [Download the Episode Explorer (.pbix)](Boundary_Pass_Oxygen_Inversions.pbix) and open it in Power BI Desktop.
 
 ## What you can explore
 
@@ -22,7 +27,7 @@ A near-bottom oxygen inversion occurs when the deepest water contains more disso
 ## Findings
 
 - The median episode spanned **2 consecutive hourly samples**. The longest spanned **10**.
-- At peak strength, **93 episodes** were classified as spring, **73** as neap, and **166** as intermediate.
+- Of the 332 episodes, 93 peaked during spring tides, 73 during neap tides, and 166 during intermediate conditions.
 
 The tide-class counts describe the episodes in this dataset. Estimating how likely an inversion was under each tide class would require the total modeled hours spent in each class, including hours without inversions.
 
