@@ -31,8 +31,21 @@ A near-bottom oxygen inversion occurs when the deepest water contains more disso
 
 The tide-class counts describe the episodes in this dataset. Estimating how likely an inversion was under each tide class would require the total modeled hours spent in each class, including hours without inversions.
 
+## Three-hour inversion forecast
+
+I compared five models for predicting whether a near-bottom oxygen inversion
+would start within the next three hours at Boundary Pass. I trained and tuned
+the models on hourly SalishSeaCast output from February–April 2013–2019 and
+tested them separately on 2020, 2021, and 2022.
+
+In the random forest ablation, adding currents and sea surface height raised
+mean average precision from **0.445 to 0.685**. Adding salinity brought it to
+**0.695**. Each test year received equal weight.
+
+![Power BI model comparison and random forest ablation](./forecast-performance.png)
+
 ## Tools and data
 
 - **Tools:** Power BI Desktop, CSV
 - **Data source:** SalishSeaCast model output for Boundary Pass
-- **Report:** Episode Explorer
+- **Reports:** Episode Explorer and Forecast Performance
