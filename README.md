@@ -33,14 +33,30 @@ The tide-class counts describe the episodes in this dataset. Estimating how like
 
 ## Three-hour inversion forecast
 
-I compared five models for predicting whether a near-bottom oxygen inversion
-would start within the next three hours at Boundary Pass. I trained and tuned
-the models on hourly SalishSeaCast output from February–April 2013–2019 and
-tested them separately on 2020, 2021, and 2022.
+I built a Python pipeline to predict whether a near-bottom dissolved oxygen
+inversion would start within the next three hours at Boundary Pass. The inputs
+used hourly SalishSeaCast data available at the forecast time, including oxygen
+gradients, salinity differences, near-bottom currents, and sea surface height.
 
-In the random forest ablation, adding currents and sea surface height raised
-mean average precision from **0.445 to 0.685**. Adding salinity brought it to
-**0.695**. Each test year received equal weight.
+I compared a decision tree, bagged trees, random forest, gradient boosting,
+and a small neural network against a simple oxygen-gradient baseline.
+I tuned the models using chronological validation on February–April data
+from 2013–2019, then evaluated them separately on 2020, 2021, and 2022.
+
+### What improved the forecasts?
+
+I tested eight combinations of inputs with the random forest to see which
+ocean variables added predictive value. Adding currents and sea surface
+height raised mean average precision from **0.445 to 0.685**. Adding
+salinity brought it to **0.695**. Average precision was calculated per
+forecast hour, and each test year received equal weight.
+
+### Power BI preview
+
+The Forecast Performance page lets readers filter the model comparison by
+test year and compare oxygen-only models with models that also use ocean
+conditions. A separate chart shows the three-year mean for all eight
+random forest input combinations.
 
 ![Power BI model comparison and random forest ablation](./forecast-performance.png)
 
